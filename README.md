@@ -39,7 +39,16 @@ php artisan migrate:fresh --seed
 composer run dev
 ```
 
+This project does not require Vite for the current demo build, because the frontend pages are served directly from `public/`.
+So `composer run dev` simply starts the Laravel server.
+
 After startup, open the address shown by Laravel and use the pages from `public/`, for example `/index.html`.
+
+If you prefer, you can run the same thing directly:
+
+```bash
+php artisan serve
+```
 
 ## Demo accounts
 
