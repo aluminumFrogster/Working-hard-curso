@@ -11,7 +11,7 @@
     <style>
         .checkout-section {
             padding: 40px 0 80px;
-            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            background: linear-gradient(180deg, #f6eedf 0%, #efe4d3 100%);
             min-height: 100vh;
         }
         
@@ -29,10 +29,11 @@
         }
         
         .checkout-form-card, .order-summary-card {
-            background: white;
+            background: rgba(255, 251, 246, 0.94);
             border-radius: 20px;
             padding: 35px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            box-shadow: 0 18px 40px rgba(21, 50, 67, 0.10);
+            border: 1px solid rgba(31, 58, 74, 0.1);
         }
         
         .form-section {
@@ -40,18 +41,18 @@
         }
         
         .form-section h3 {
-            color: #2c3e50;
+            color: #173243;
             font-size: 22px;
             margin-bottom: 20px;
             padding-bottom: 15px;
-            border-bottom: 2px solid #f8f9fa;
+            border-bottom: 2px solid rgba(31, 58, 74, 0.08);
             display: flex;
             align-items: center;
             gap: 10px;
         }
         
         .form-section h3 i {
-            color: #667eea;
+            color: #d6672a;
         }
         
         .form-row {
@@ -69,7 +70,7 @@
             display: block;
             margin-bottom: 8px;
             font-weight: 600;
-            color: #2c3e50;
+            color: #173243;
             font-size: 14px;
         }
         
@@ -78,19 +79,21 @@
         .form-group select {
             width: 100%;
             padding: 15px;
-            border: 2px solid #e0e0e0;
+            border: 1px solid rgba(31, 58, 74, 0.12);
             border-radius: 10px;
             font-size: 15px;
             transition: all 0.3s ease;
             font-family: inherit;
+            color: #173243;
+            background: rgba(255, 255, 255, 0.92);
         }
         
         .form-group input:focus,
         .form-group textarea:focus,
         .form-group select:focus {
             outline: none;
-            border-color: #667eea;
-            box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+            border-color: rgba(214, 103, 42, 0.45);
+            box-shadow: 0 0 0 4px rgba(214, 103, 42, 0.12);
         }
         
         .form-group textarea {
@@ -106,12 +109,13 @@
         }
         
         .payment-method {
-            border: 2px solid #e0e0e0;
+            border: 1px solid rgba(31, 58, 74, 0.12);
             border-radius: 12px;
             padding: 20px;
             cursor: pointer;
             transition: all 0.3s ease;
             text-align: center;
+            background: rgba(255, 251, 246, 0.92);
         }
         
         .payment-method input[type="radio"] {
@@ -119,8 +123,8 @@
         }
         
         .payment-method input[type="radio"]:checked + .payment-content {
-            border-color: #667eea;
-            background: rgba(102, 126, 234, 0.05);
+            border-color: rgba(214, 103, 42, 0.4);
+            background: rgba(214, 103, 42, 0.08);
         }
         
         .payment-content {
@@ -136,12 +140,16 @@
         
         .payment-content i {
             font-size: 32px;
-            color: #667eea;
+            color: #d6672a;
         }
         
         .payment-content span {
             font-weight: 600;
-            color: #2c3e50;
+            color: #173243;
+        }
+
+        .payment-content small {
+            color: #42545f;
         }
         
         .uploaded-images-preview {
@@ -170,7 +178,7 @@
             top: 5px;
             right: 5px;
             background: rgba(231, 76, 60, 0.9);
-            color: white;
+            color: #ffffff;
             border: none;
             border-radius: 50%;
             width: 24px;
@@ -191,11 +199,11 @@
         .summary-header {
             margin-bottom: 25px;
             padding-bottom: 20px;
-            border-bottom: 2px solid #f8f9fa;
+            border-bottom: 2px solid rgba(31, 58, 74, 0.08);
         }
         
         .summary-header h3 {
-            color: #2c3e50;
+            color: #173243;
             font-size: 24px;
             margin: 0;
         }
@@ -210,7 +218,7 @@
             display: flex;
             justify-content: space-between;
             padding: 12px 0;
-            border-bottom: 1px solid #f8f9fa;
+            border-bottom: 1px solid rgba(31, 58, 74, 0.08);
         }
         
         .summary-item:last-child {
@@ -220,26 +228,27 @@
         .summary-total {
             margin-top: 20px;
             padding-top: 20px;
-            border-top: 2px solid #667eea;
+            border-top: 2px solid rgba(214, 103, 42, 0.35);
             display: flex;
             justify-content: space-between;
             font-size: 22px;
             font-weight: 700;
-            color: #2c3e50;
+            color: #173243;
         }
         
         .delivery-address-preview {
-            background: #f8f9fa;
+            background: rgba(255, 247, 238, 0.9);
             padding: 15px;
             border-radius: 10px;
             margin-top: 10px;
             font-size: 14px;
-            color: #555;
+            color: #42545f;
+            border: 1px solid rgba(31, 58, 74, 0.08);
         }
         
         .delivery-address-preview i {
             margin-right: 8px;
-            color: #667eea;
+            color: #d6672a;
         }
         
         @media (max-width: 1024px) {
@@ -263,9 +272,24 @@
         }
         
         .cart-item:hover {
-            border-color: #667eea !important;
-            box-shadow: 0 8px 20px rgba(102, 126, 234, 0.15) !important;
+            border-color: rgba(214, 103, 42, 0.32) !important;
+            box-shadow: 0 12px 24px rgba(21, 50, 67, 0.12) !important;
             transform: translateY(-2px);
+        }
+
+        .cart-items-card {
+            background: rgba(255, 251, 246, 0.94) !important;
+            border: 1px solid rgba(31, 58, 74, 0.1);
+            box-shadow: 0 18px 40px rgba(21, 50, 67, 0.10) !important;
+        }
+
+        .cart-items-card h2,
+        .summary-item,
+        .summary-total,
+        .checkout-layout,
+        .checkout-form-card,
+        .order-summary-card {
+            color: #173243 !important;
         }
     </style>
 </head>
@@ -315,7 +339,7 @@
             <!-- Cart Items Display -->
             <div class="cart-items-section" id="cartItemsSection" style="display: none;">
                 <div class="cart-items-card" style="background: white; border-radius: 20px; padding: 35px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); margin-bottom: 30px;">
-                    <h2 style="margin-bottom: 20px; color: #2c3e50;">Товары в корзине</h2>
+                    <h2 style="margin-bottom: 20px; color: #173243;">Товары в корзине</h2>
                     <div class="cart-items" id="cartItemsList">
                         <!-- Items loaded by JavaScript -->
                     </div>
@@ -485,7 +509,7 @@
                         </div>
                     </div>
                     
-                    <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid #f8f9fa;">
+                    <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(31, 58, 74, 0.08);">
                         <a href="catalog.html" class="btn btn-outline btn-full">
                             <i class="fas fa-arrow-left"></i>Вернуться к покупкам
                         </a>

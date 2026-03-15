@@ -463,16 +463,16 @@ function initCalculator() {
         // Show last 5 calculations
         const recentCalculations = userCalculations.slice(-5).reverse();
         historyList.innerHTML = recentCalculations.map(calc => `
-            <div class="history-item" style="padding: 15px; background: #f8f9fa; border-radius: 8px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center;">
+            <div class="history-item" style="padding: 15px; background: rgba(255, 251, 246, 0.92); border: 1px solid rgba(31, 58, 74, 0.1); border-radius: 12px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center;">
                 <div style="flex: 1;">
                     <strong>${calc.name}</strong>
-                    <p style="margin: 5px 0; color: #7f8c8d; font-size: 14px;">
+                    <p style="margin: 5px 0; color: #42545f; font-size: 14px;">
                         ${calc.circulation} шт. | ${calc.paperType} ${calc.paperWeight}г/м² | ${calc.colorType}
                     </p>
-                    <span style="color: #bdc3c7; font-size: 12px;">${calc.date}</span>
+                    <span style="color: #5f717b; font-size: 12px;">${calc.date}</span>
                 </div>
                 <div style="display: flex; align-items: center; gap: 15px;">
-                    <div style="font-size: 18px; font-weight: 700; color: #667eea;">
+                    <div style="font-size: 18px; font-weight: 700; color: #b4551d;">
                         ${formatPrice(calc.price)}
                     </div>
                     <button class="btn btn-outline btn-sm delete-calculation-btn" data-calc-id="${calc.id}" style="padding: 6px 12px; font-size: 12px;" title="Удалить">

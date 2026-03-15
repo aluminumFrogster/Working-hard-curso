@@ -203,10 +203,10 @@ function showConfirmModal(message, title = 'Подтверждение') {
         modal.innerHTML = `
             <div class="modal-content" style="max-width: 450px;">
                 <span class="close">&times;</span>
-                <h2 style="margin-bottom: 20px; color: #2c3e50;">
+                <h2 style="margin-bottom: 20px; color: #173243;">
                     <i class="fas fa-question-circle"></i> ${title}
                 </h2>
-                <p style="margin-bottom: 25px; font-size: 16px; line-height: 1.6; color: #555;">
+                <p style="margin-bottom: 25px; font-size: 16px; line-height: 1.6; color: #30424d;">
                     ${message}
                 </p>
                 <div style="display: flex; gap: 10px; justify-content: flex-end;">
@@ -249,10 +249,10 @@ function showAlertModal(message, title = 'Уведомление', type = 'info'
             'success': 'fa-check-circle'
         };
         const colors = {
-            'info': '#3498db',
-            'warning': '#f39c12',
-            'error': '#e74c3c',
-            'success': '#2ecc71'
+            'info': '#1f3a4a',
+            'warning': '#b06d15',
+            'error': '#c94f3d',
+            'success': '#2f7d5b'
         };
 
         const modal = document.createElement('div');
@@ -264,7 +264,7 @@ function showAlertModal(message, title = 'Уведомление', type = 'info'
                 <h2 style="margin-bottom: 20px; color: ${colors[type] || colors.info};">
                     <i class="fas ${icons[type] || icons.info}"></i> ${title}
                 </h2>
-                <div style="margin-bottom: 25px; font-size: 16px; line-height: 1.6; color: #555;">
+                <div style="margin-bottom: 25px; font-size: 16px; line-height: 1.6; color: #30424d;">
                     ${message}
                 </div>
                 <div style="display: flex; justify-content: flex-end;">

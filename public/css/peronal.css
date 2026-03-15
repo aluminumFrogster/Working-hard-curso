@@ -964,3 +964,200 @@
 @keyframes spin {
     to { transform: rotate(360deg); }
 }
+
+/* Cabinet theme refresh */
+.personal-cabinet {
+    background:
+        radial-gradient(circle at top left, rgba(214, 103, 42, 0.18), transparent 24%),
+        radial-gradient(circle at top right, rgba(31, 58, 74, 0.14), transparent 24%),
+        linear-gradient(180deg, #f5ecdf 0%, #f0e6d8 100%);
+}
+
+.personal-cabinet::before {
+    background: linear-gradient(135deg, rgba(255, 255, 255, 0.08), transparent 60%);
+    opacity: 1;
+}
+
+.personal-cabinet .page-header {
+    color: var(--dark);
+    background: linear-gradient(135deg, rgba(255, 248, 240, 0.84), rgba(249, 236, 220, 0.92));
+    border: 1px solid rgba(31, 58, 74, 0.1);
+    border-radius: 28px;
+    padding: 28px 32px;
+    box-shadow: 0 16px 35px rgba(21, 50, 67, 0.1);
+}
+
+.personal-cabinet .page-header h1,
+.personal-cabinet .page-header p {
+    color: var(--dark);
+    text-shadow: none;
+}
+
+.cabinet-sidebar,
+.cabinet-content,
+.order-created-modal .modal-box {
+    background: rgba(255, 251, 246, 0.94);
+    border: 1px solid rgba(31, 58, 74, 0.1);
+    box-shadow: 0 20px 45px rgba(19, 39, 52, 0.12);
+}
+
+.user-avatar,
+.admin-avatar {
+    background: linear-gradient(135deg, #d6672a, #ef8a37);
+    box-shadow: 0 10px 24px rgba(214, 103, 42, 0.24);
+}
+
+.user-info h3,
+.tab-header h2,
+.order-info h3,
+.calc-history-info h4,
+.settings-section h3 {
+    color: var(--dark);
+}
+
+.user-info p,
+.order-date,
+.calc-history-date,
+.setting-item,
+.settings-description {
+    color: #43545f;
+}
+
+.nav-item {
+    color: var(--dark);
+    border-radius: 16px;
+}
+
+.nav-item:hover {
+    background: rgba(214, 103, 42, 0.08);
+    color: var(--accent);
+}
+
+.nav-item.active {
+    background: linear-gradient(135deg, var(--primary), #294c61);
+    border-color: rgba(31, 58, 74, 0.1);
+    box-shadow: 0 12px 28px rgba(31, 58, 74, 0.22);
+    color: #ffffff;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.14);
+}
+
+.tab-header {
+    border-bottom-color: rgba(31, 58, 74, 0.08);
+}
+
+.order-filters select,
+.form-group input,
+.form-group textarea,
+.form-group select {
+    background: rgba(255, 255, 255, 0.92);
+    border: 1px solid rgba(31, 58, 74, 0.12);
+    border-radius: 16px;
+    color: #1f313b;
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #677780;
+    opacity: 1;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus,
+.order-filters select:focus {
+    border-color: rgba(214, 103, 42, 0.45);
+    box-shadow: 0 0 0 4px rgba(214, 103, 42, 0.12);
+}
+
+.order-card {
+    background: rgba(255, 254, 251, 0.96);
+    border-color: rgba(31, 58, 74, 0.08);
+    box-shadow: 0 10px 24px rgba(21, 50, 67, 0.08);
+}
+
+.order-card:hover {
+    border-color: rgba(214, 103, 42, 0.28);
+    box-shadow: 0 18px 34px rgba(21, 50, 67, 0.12);
+}
+
+.order-card::before {
+    background: linear-gradient(180deg, var(--accent), #ef8a37);
+}
+
+.order-card.status-new::before {
+    background: linear-gradient(180deg, #457b9d, #30576f);
+}
+
+.order-card.status-processing::before {
+    background: linear-gradient(180deg, #d18a26, #b06d15);
+}
+
+.order-card.status-ready::before {
+    background: linear-gradient(180deg, #2f7d5b, #235f45);
+}
+
+.order-card.status-completed::before {
+    background: linear-gradient(180deg, #6d7b85, #55616a);
+}
+
+.status-new,
+.status-processing,
+.status-ready,
+.status-completed {
+    border-radius: 999px;
+    padding: 8px 14px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+}
+
+.status-new {
+    background: rgba(69, 123, 157, 0.14);
+    color: #30576f;
+}
+
+.status-processing {
+    background: rgba(209, 138, 38, 0.16);
+    color: #9a6010;
+}
+
+.status-ready {
+    background: rgba(47, 125, 91, 0.15);
+    color: #235f45;
+}
+
+.status-completed {
+    background: rgba(109, 123, 133, 0.15);
+    color: #4b5962;
+}
+
+.order-card p,
+.order-card span,
+.cabinet-content p,
+.cabinet-content li,
+.cabinet-content label,
+.settings-section p,
+.user-info p {
+    color: #30424d;
+}
+
+.cabinet-content .btn-primary {
+    background: linear-gradient(135deg, var(--accent), #ef8a37);
+    color: #ffffff;
+    text-shadow: 0 1px 1px rgba(0, 0, 0, 0.14);
+}
+
+.cabinet-content .btn-outline {
+    background: rgba(255, 253, 249, 0.72);
+    border-color: rgba(31, 58, 74, 0.14);
+    color: #173243;
+}
+
+.cabinet-content .btn-outline:hover,
+.cabinet-content .btn-outline:focus {
+    color: #ffffff;
+}
+
+.settings-section {
+    background: rgba(255, 249, 242, 0.86);
+    border-color: rgba(31, 58, 74, 0.08);
+}

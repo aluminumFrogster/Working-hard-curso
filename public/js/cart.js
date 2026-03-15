@@ -115,21 +115,21 @@ function loadCartItemsForCheckout() {
     if (!cartItemsList) return;
     
     if (cart.length === 0) {
-        cartItemsList.innerHTML = '<p style="text-align: center; color: #999;">Корзина пуста</p>';
+        cartItemsList.innerHTML = '<p style="text-align: center; color: #42545f;">Корзина пуста</p>';
         return;
     }
     
     cartItemsList.innerHTML = cart.map(item => `
-        <div class="cart-item" style="display: flex; align-items: center; gap: 20px; padding: 20px; border: 2px solid #f8f9fa; border-radius: 12px; margin-bottom: 15px; cursor: pointer; transition: all 0.3s ease;" onclick="selectCartItem(${item.id})">
-            <div style="width: 80px; height: 80px; border-radius: 10px; overflow: hidden; background: #f8f9fa; display: flex; align-items: center; justify-content: center;">
+        <div class="cart-item" style="display: flex; align-items: center; gap: 20px; padding: 20px; border: 1px solid rgba(31, 58, 74, 0.1); border-radius: 16px; margin-bottom: 15px; cursor: pointer; transition: all 0.3s ease; background: rgba(255, 251, 246, 0.92);" onclick="selectCartItem(${item.id})">
+            <div style="width: 80px; height: 80px; border-radius: 10px; overflow: hidden; background: #f7ede0; display: flex; align-items: center; justify-content: center;">
                 ${item.images && item.images.length > 0 && item.images[0].type.startsWith('image/') 
                     ? `<img src="${item.images[0].data}" style="width: 100%; height: 100%; object-fit: cover;">`
-                    : `<i class="fas fa-${getProductIcon(item.type)}" style="font-size: 32px; color: #667eea;"></i>`
+                    : `<i class="fas fa-${getProductIcon(item.type)}" style="font-size: 32px; color: #d6672a;"></i>`
                 }
             </div>
             <div style="flex: 1;">
-                <h3 style="margin: 0 0 8px 0; color: #2c3e50; font-size: 18px;">${item.name}</h3>
-                <div style="color: #7f8c8d; font-size: 14px;">
+                <h3 style="margin: 0 0 8px 0; color: #173243; font-size: 18px;">${item.name}</h3>
+                <div style="color: #42545f; font-size: 14px;">
                     ${item.params ? `
                         <span>Бумага: ${item.params.paperType || 'Не указано'}</span> | 
                         <span>Цветность: ${item.params.colorType || 'Не указано'}</span> | 
@@ -137,15 +137,15 @@ function loadCartItemsForCheckout() {
                     ` : ''}
                 </div>
                 ${item.images && item.images.length > 0 ? `
-                    <div style="margin-top: 8px; font-size: 12px; color: #667eea;">
+                    <div style="margin-top: 8px; font-size: 12px; color: #b4551d;">
                         <i class="fas fa-image"></i> Загружено макетов: ${item.images.length}
                     </div>
                 ` : ''}
             </div>
-            <div style="font-size: 22px; font-weight: 700; color: #667eea;">
+            <div style="font-size: 22px; font-weight: 700; color: #b4551d;">
                 ${formatPrice(item.price * (item.quantity || 1))}
             </div>
-            <button class="remove-btn" onclick="event.stopPropagation(); removeCartItem(${item.id})" style="background: #e74c3c; color: white; border: none; border-radius: 50%; width: 36px; height: 36px; cursor: pointer; display: flex; align-items: center; justify-content: center;">
+            <button class="remove-btn" onclick="event.stopPropagation(); removeCartItem(${item.id})" style="background: #c94f3d; color: white; border: none; border-radius: 50%; width: 36px; height: 36px; cursor: pointer; display: flex; align-items: center; justify-content: center;">
                 <i class="fas fa-trash"></i>
             </button>
         </div>
@@ -274,7 +274,7 @@ function loadCheckoutItems() {
     if (!cartItemsSummary) return;
     
     if (cart.length === 0) {
-        cartItemsSummary.innerHTML = '<p style="text-align: center; color: #999;">Корзина пуста</p>';
+        cartItemsSummary.innerHTML = '<p style="text-align: center; color: #42545f;">Корзина пуста</p>';
         return;
     }
     
@@ -282,7 +282,7 @@ function loadCheckoutItems() {
         <div class="summary-item">
             <div style="flex: 1;">
                 <strong>${item.name}</strong>
-                <div style="font-size: 12px; color: #999; margin-top: 5px;">
+                <div style="font-size: 12px; color: #42545f; margin-top: 5px;">
                     ${item.params ? `Тираж: ${item.params.circulation} шт.` : ''}
                 </div>
             </div>
@@ -343,8 +343,8 @@ function loadUploadedImages() {
             `;
         } else {
             return `
-                <div class="image-preview-item" style="display: flex; align-items: center; justify-content: center; background: #f8f9fa;">
-                    <i class="fas fa-file" style="font-size: 32px; color: #667eea;"></i>
+                <div class="image-preview-item" style="display: flex; align-items: center; justify-content: center; background: #f7ede0;">
+                    <i class="fas fa-file" style="font-size: 32px; color: #d6672a;"></i>
                 </div>
             `;
         }
@@ -530,7 +530,7 @@ function loadCartItems() {
                         ` : ''}
                     </div>
                     ${item.images && item.images.length > 0 ? `
-                        <div style="margin-top: 8px; font-size: 12px; color: #667eea;">
+                        <div style="margin-top: 8px; font-size: 12px; color: #b4551d;">
                             <i class="fas fa-image"></i> Загружено макетов: ${item.images.length}
                         </div>
                     ` : ''}

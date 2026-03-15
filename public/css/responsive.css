@@ -947,3 +947,64 @@
         margin-bottom: 10px;
     }
 }
+
+/* Keep the visual theme stable regardless of system dark mode */
+@media (prefers-color-scheme: dark) {
+    :root {
+        --light: #fff7ee;
+        --dark: #173243;
+    }
+
+    body {
+        background:
+            radial-gradient(circle at top left, rgba(214, 103, 42, 0.12), transparent 30%),
+            radial-gradient(circle at top right, rgba(31, 58, 74, 0.1), transparent 28%),
+            linear-gradient(180deg, #f7efe4 0%, #f5f0e8 46%, #f1ebe2 100%) !important;
+        color: #173243 !important;
+    }
+
+    header,
+    .product-card,
+    .feature-card,
+    .result-card,
+    .modal-content,
+    .cabinet-sidebar,
+    .cabinet-content,
+    .order-card,
+    .user-card,
+    .stat-card,
+    .settings-section,
+    .checkout-form-card,
+    .order-summary-card,
+    .cart-items-card {
+        background: rgba(255, 251, 246, 0.94) !important;
+        color: #173243 !important;
+        border-color: rgba(31, 58, 74, 0.1) !important;
+    }
+
+    input,
+    select,
+    textarea {
+        background: rgba(255, 255, 255, 0.92) !important;
+        color: #173243 !important;
+        border-color: rgba(31, 58, 74, 0.12) !important;
+    }
+
+    nav a,
+    .page-header p,
+    .product-info p,
+    .feature-card p,
+    .step p,
+    .user-info p,
+    .text-muted,
+    .page-info {
+        color: #30424d !important;
+    }
+
+    nav a:hover,
+    nav a.active,
+    .btn-primary,
+    .btn-outline:hover {
+        color: #ffffff !important;
+    }
+}
